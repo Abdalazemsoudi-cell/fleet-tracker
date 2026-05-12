@@ -1,0 +1,40 @@
+{
+  "name": "Fleet Maintenance Tracker — Canal Sugar",
+  "short_name": "Fleet Tracker",
+  "description": "Canal Sugar Farm Workshop — Tractor & Fleet Maintenance Tracker",
+  "start_url": "./Fleet_Tracker_v5.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a5276",
+  "theme_color": "#1a5276",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Fleet Status",
+      "short_name": "Fleet",
+      "description": "View fleet status",
+      "url": "./Fleet_Tracker_v5.html#fleet"
+    },
+    {
+      "name": "Alerts",
+      "short_name": "Alerts",
+      "description": "View maintenance alerts",
+      "url": "./Fleet_Tracker_v5.html#alerts"
+    }
+  ]
+}
